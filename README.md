@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Sixteen New Components, and Charts You Can Touch](https://www.codenameone.com/blog/sixteen-components-and-charts-you-can-touch/)
 - [Open Photoshop, Sketch and Figma Files in Your App, and Play Rive Animations](https://www.codenameone.com/blog/photoshop-sketch-figma-and-rive-in-your-app/)
 - [Open, Edit, Spell Check and Present Word and PowerPoint Files Inside Your App](https://www.codenameone.com/blog/word-documents-and-presentations-in-your-app/)
 - [We Built a Full Shopify Clone in Three Days](https://www.codenameone.com/blog/full-shopify-clone-in-three-days/)
@@ -40,7 +41,6 @@
 - [Shopify Was Wrong and Right to Dump React Native](https://www.codenameone.com/blog/shopify-was-wrong-and-right-to-dump-react-native/)
 - [Debug Your Dart in a Java Debugger, and JFX Central on a Phone](https://www.codenameone.com/blog/debug-dart-in-a-java-debugger/)
 - [Port Your Spring Code With Fewer Edits, and Libraries That Bring Their Own Server](https://www.codenameone.com/blog/cn1libs-with-a-server-side/)
-- [Packaging Java Apps for Xbox Developer Mode, and Why Consoles Need Help](https://www.codenameone.com/blog/codename-one-on-xbox/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
