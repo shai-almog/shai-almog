@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Stop Debuggers, Hooking Tools and Keyloggers Before They Reach Your Users&#39; Money](https://www.codenameone.com/blog/stop-debuggers-hooks-and-keyloggers/)
 - [Sixteen New Components, and Charts You Can Touch](https://www.codenameone.com/blog/sixteen-components-and-charts-you-can-touch/)
 - [Open Photoshop, Sketch and Figma Files in Your App, and Play Rive Animations](https://www.codenameone.com/blog/photoshop-sketch-figma-and-rive-in-your-app/)
 - [Open, Edit, Spell Check and Present Word and PowerPoint Files Inside Your App](https://www.codenameone.com/blog/word-documents-and-presentations-in-your-app/)
@@ -40,7 +41,6 @@
 - [Calendars, Gantt Charts and Booking Apps Without Writing a Calendar](https://www.codenameone.com/blog/scheduler-gantt-and-material-pickers/)
 - [Shopify Was Wrong and Right to Dump React Native](https://www.codenameone.com/blog/shopify-was-wrong-and-right-to-dump-react-native/)
 - [Debug Your Dart in a Java Debugger, and JFX Central on a Phone](https://www.codenameone.com/blog/debug-dart-in-a-java-debugger/)
-- [Port Your Spring Code With Fewer Edits, and Libraries That Bring Their Own Server](https://www.codenameone.com/blog/cn1libs-with-a-server-side/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
