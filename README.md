@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Oracle, SQL Server and Your Own Map Server, From One Java Backend](https://www.codenameone.com/blog/oracle-sql-server-and-your-own-map-server/)
 - [Stop Debuggers, Hooking Tools and Keyloggers Before They Reach Your Users&#39; Money](https://www.codenameone.com/blog/stop-debuggers-hooks-and-keyloggers/)
 - [Sixteen New Components, and Charts You Can Touch](https://www.codenameone.com/blog/sixteen-components-and-charts-you-can-touch/)
 - [Open Photoshop, Sketch and Figma Files in Your App, and Play Rive Animations](https://www.codenameone.com/blog/photoshop-sketch-figma-and-rive-in-your-app/)
@@ -40,7 +41,6 @@
 - [Subscriptions, Paywalls and a Customer Center, and We Don&#39;t Take a Cut](https://www.codenameone.com/blog/subscriptions-and-paywalls-without-a-revenue-cut/)
 - [Calendars, Gantt Charts and Booking Apps Without Writing a Calendar](https://www.codenameone.com/blog/scheduler-gantt-and-material-pickers/)
 - [Shopify Was Wrong and Right to Dump React Native](https://www.codenameone.com/blog/shopify-was-wrong-and-right-to-dump-react-native/)
-- [Debug Your Dart in a Java Debugger, and JFX Central on a Phone](https://www.codenameone.com/blog/debug-dart-in-a-java-debugger/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
