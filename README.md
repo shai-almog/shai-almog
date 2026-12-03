@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Let Your Agent Freeze Time in the Simulator, and Run the Phone&#39;s Own AI Model](https://www.codenameone.com/blog/agents-that-freeze-time-and-on-device-ai/)
 - [Oracle, SQL Server and Your Own Map Server, From One Java Backend](https://www.codenameone.com/blog/oracle-sql-server-and-your-own-map-server/)
 - [Stop Debuggers, Hooking Tools and Keyloggers Before They Reach Your Users&#39; Money](https://www.codenameone.com/blog/stop-debuggers-hooks-and-keyloggers/)
 - [Sixteen New Components, and Charts You Can Touch](https://www.codenameone.com/blog/sixteen-components-and-charts-you-can-touch/)
@@ -40,7 +41,6 @@
 - [Kafka Listeners, Mail and Live Streams in Your Backend, With Records as Entities](https://www.codenameone.com/blog/kafka-mail-and-records-in-your-java-backend/)
 - [Subscriptions, Paywalls and a Customer Center, and We Don&#39;t Take a Cut](https://www.codenameone.com/blog/subscriptions-and-paywalls-without-a-revenue-cut/)
 - [Calendars, Gantt Charts and Booking Apps Without Writing a Calendar](https://www.codenameone.com/blog/scheduler-gantt-and-material-pickers/)
-- [Shopify Was Wrong and Right to Dump React Native](https://www.codenameone.com/blog/shopify-was-wrong-and-right-to-dump-react-native/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
