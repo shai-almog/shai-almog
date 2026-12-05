@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Faster Reads the Build Won&#39;t Let You Break, and gRPC for Your Java Backend](https://www.codenameone.com/blog/read-only-transactions-grpc-and-more/)
 - [Server for $1 Per Month](https://www.codenameone.com/blog/server-for-1-dollar-per-month/)
 - [Let Your Agent Freeze Time in the Simulator, and Run the Phone&#39;s Own AI Model](https://www.codenameone.com/blog/agents-that-freeze-time-and-on-device-ai/)
 - [Oracle, SQL Server and Your Own Map Server, From One Java Backend](https://www.codenameone.com/blog/oracle-sql-server-and-your-own-map-server/)
@@ -40,7 +41,6 @@
 - [Windows Kiosks and Command Line Tools, Built From Java](https://www.codenameone.com/blog/windows-kiosks-and-command-line-apps/)
 - [Ship Your Game on Steam, and Why the Art Matters More Than the Engine](https://www.codenameone.com/blog/ship-your-java-game-on-steam/)
 - [Kafka Listeners, Mail and Live Streams in Your Backend, With Records as Entities](https://www.codenameone.com/blog/kafka-mail-and-records-in-your-java-backend/)
-- [Subscriptions, Paywalls and a Customer Center, and We Don&#39;t Take a Cut](https://www.codenameone.com/blog/subscriptions-and-paywalls-without-a-revenue-cut/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
