@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Turn Your Figma, Sketch or HTML Design Into Working Forms](https://www.codenameone.com/blog/turn-figma-sketch-and-html-into-forms/)
 - [Build a Side Scroller Your Server Can Replay Frame for Frame](https://www.codenameone.com/blog/build-a-side-scroller-your-server-can-verify/)
 - [Faster Reads the Build Won&#39;t Let You Break, and gRPC for Your Java Backend](https://www.codenameone.com/blog/read-only-transactions-grpc-and-more/)
 - [Server for $1 Per Month](https://www.codenameone.com/blog/server-for-1-dollar-per-month/)
@@ -40,7 +41,6 @@
 - [Why My Kids are Learning to Program - The New Baseline](https://www.codenameone.com/blog/why-my-kids-are-learning-to-program/)
 - [Run an LLM and Whisper on the Phone, With No Server Bill](https://www.codenameone.com/blog/run-an-llm-on-the-phone/)
 - [Windows Kiosks and Command Line Tools, Built From Java](https://www.codenameone.com/blog/windows-kiosks-and-command-line-apps/)
-- [Ship Your Game on Steam, and Why the Art Matters More Than the Engine](https://www.codenameone.com/blog/ship-your-java-game-on-steam/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
