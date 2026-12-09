@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Launch Your Own Language Tutoring App With AI and Human Teachers](https://www.codenameone.com/blog/launch-a-language-tutoring-app/)
 - [Review the 30,000 Lines Your Agent Wrote Without Reading Them Top to Bottom](https://www.codenameone.com/blog/review-ai-generated-code-visually/)
 - [Turn Your Figma, Sketch or HTML Design Into Working Forms](https://www.codenameone.com/blog/turn-figma-sketch-and-html-into-forms/)
 - [Build a Side Scroller Your Server Can Replay Frame for Frame](https://www.codenameone.com/blog/build-a-side-scroller-your-server-can-verify/)
@@ -40,7 +41,6 @@
 - [Build a Multi-Tenant SaaS Backend That Can&#39;t Leak One Customer Into Another](https://www.codenameone.com/blog/multi-tenant-saas-backend-in-java/)
 - [A Million Rows and Live Excel Formulas, Inside Your Own App](https://www.codenameone.com/blog/a-million-rows-and-live-excel-formulas/)
 - [Why My Kids are Learning to Program - The New Baseline](https://www.codenameone.com/blog/why-my-kids-are-learning-to-program/)
-- [Run an LLM and Whisper on the Phone, With No Server Bill](https://www.codenameone.com/blog/run-an-llm-on-the-phone/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
