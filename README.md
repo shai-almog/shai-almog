@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [I See Dead Apps](https://www.codenameone.com/blog/i-see-dead-apps/)
 - [Twenty New Components You Won&#39;t Have to Write Yourself](https://www.codenameone.com/blog/twenty-new-components-for-your-app/)
 - [Launch Your Own Language Tutoring App With AI and Human Teachers](https://www.codenameone.com/blog/launch-a-language-tutoring-app/)
 - [Review the 30,000 Lines Your Agent Wrote Without Reading Them Top to Bottom](https://www.codenameone.com/blog/review-ai-generated-code-visually/)
@@ -40,7 +41,6 @@
 - [Fieldline: Launch Your Own Field Service App, With a Scheduler That Plans the Week](https://www.codenameone.com/blog/field-service-scheduling-template/)
 - [Invoices, Tickets and Reports: Generate, View and Print PDFs From One Java Codebase](https://www.codenameone.com/blog/generate-and-view-pdfs-in-java/)
 - [Build a Multi-Tenant SaaS Backend That Can&#39;t Leak One Customer Into Another](https://www.codenameone.com/blog/multi-tenant-saas-backend-in-java/)
-- [A Million Rows and Live Excel Formulas, Inside Your Own App](https://www.codenameone.com/blog/a-million-rows-and-live-excel-formulas/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
