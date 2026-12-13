@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Your Settings Screen From One Annotated Class](https://www.codenameone.com/blog/settings-screen-from-one-class/)
 - [Mail, Chat, an AI Assistant and a Whole Social Network for Your App](https://www.codenameone.com/blog/mail-chat-and-ai-in-one-api/)
 - [I See Dead Apps](https://www.codenameone.com/blog/i-see-dead-apps/)
 - [Twenty New Components You Won&#39;t Have to Write Yourself](https://www.codenameone.com/blog/twenty-new-components-for-your-app/)
@@ -40,7 +41,6 @@
 - [Brickyard: Launch Your Own Game Platform, With the Studio Inside the App](https://www.codenameone.com/blog/build-a-game-platform-with-luau-scripting/)
 - [Flowcharts, Node Editors and Kanban Boards Are Now Standard Components](https://www.codenameone.com/blog/diagrams-flowcharts-and-kanban-boards/)
 - [Fieldline: Launch Your Own Field Service App, With a Scheduler That Plans the Week](https://www.codenameone.com/blog/field-service-scheduling-template/)
-- [Invoices, Tickets and Reports: Generate, View and Print PDFs From One Java Codebase](https://www.codenameone.com/blog/generate-and-view-pdfs-in-java/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
