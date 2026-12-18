@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [And Now for Something Completely Different](https://www.codenameone.com/blog/and-now-for-something-completely-different/)
 - [Build a Static Linux Server Binary on Your Mac](https://www.codenameone.com/blog/build-linux-servers-on-a-mac/)
 - [Photo and Video Editing Your Users Can Describe in Words](https://www.codenameone.com/blog/agentic-photo-and-video-editing/)
 - [Take Card Payments and Run a Register From Java](https://www.codenameone.com/blog/card-terminals-and-pos-hardware/)
@@ -40,7 +41,6 @@
 - [Stop Debuggers, Hooking Tools and Keyloggers Before They Reach Your Users&#39; Money](https://www.codenameone.com/blog/stop-debuggers-hooks-and-keyloggers/)
 - [Sixteen New Components, and Charts You Can Touch](https://www.codenameone.com/blog/sixteen-components-and-charts-you-can-touch/)
 - [Open Photoshop, Sketch and Figma Files in Your App, and Play Rive Animations](https://www.codenameone.com/blog/photoshop-sketch-figma-and-rive-in-your-app/)
-- [Open, Edit, Spell Check and Present Word and PowerPoint Files Inside Your App](https://www.codenameone.com/blog/word-documents-and-presentations-in-your-app/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
