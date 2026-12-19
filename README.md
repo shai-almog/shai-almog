@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Run Your App on a Real iPhone in Seconds: No Certificate, No Cloud, No Cable](https://www.codenameone.com/blog/run-your-app-on-an-iphone-in-seconds/)
 - [And Now for Something Completely Different](https://www.codenameone.com/blog/and-now-for-something-completely-different/)
 - [Build a Static Linux Server Binary on Your Mac](https://www.codenameone.com/blog/build-linux-servers-on-a-mac/)
 - [Photo and Video Editing Your Users Can Describe in Words](https://www.codenameone.com/blog/agentic-photo-and-video-editing/)
@@ -40,7 +41,6 @@
 - [Oracle, SQL Server and Your Own Map Server, From One Java Backend](https://www.codenameone.com/blog/oracle-sql-server-and-your-own-map-server/)
 - [Stop Debuggers, Hooking Tools and Keyloggers Before They Reach Your Users&#39; Money](https://www.codenameone.com/blog/stop-debuggers-hooks-and-keyloggers/)
 - [Sixteen New Components, and Charts You Can Touch](https://www.codenameone.com/blog/sixteen-components-and-charts-you-can-touch/)
-- [Open Photoshop, Sketch and Figma Files in Your App, and Play Rive Animations](https://www.codenameone.com/blog/photoshop-sketch-figma-and-rive-in-your-app/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
