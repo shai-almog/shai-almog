@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Vibe Code 3D Apps That Compile: A three.js API in Java](https://www.codenameone.com/blog/vibe-code-3d-apps-that-compile/)
 - [Hand Out a Link, Approve Your Beta Testers Later](https://www.codenameone.com/blog/hand-out-a-link-approve-beta-testers-later/)
 - [We Moved Our Production Cloud Off Spring Boot. Here&#39;s What Broke.](https://www.codenameone.com/blog/we-moved-our-cloud-off-spring-boot/)
 - [Run Your App on a Real iPhone in Seconds: No Certificate, No Cloud, No Cable](https://www.codenameone.com/blog/run-your-app-on-an-iphone-in-seconds/)
@@ -40,7 +41,6 @@
 - [Faster Reads the Build Won&#39;t Let You Break, and gRPC for Your Java Backend](https://www.codenameone.com/blog/read-only-transactions-grpc-and-more/)
 - [Server for $1 Per Month](https://www.codenameone.com/blog/server-for-1-dollar-per-month/)
 - [Let Your Agent Freeze Time in the Simulator, and Run the Phone&#39;s Own AI Model](https://www.codenameone.com/blog/agents-that-freeze-time-and-on-device-ai/)
-- [Oracle, SQL Server and Your Own Map Server, From One Java Backend](https://www.codenameone.com/blog/oracle-sql-server-and-your-own-map-server/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
