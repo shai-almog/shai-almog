@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [AI Built UIs That Don&#39;t Look AI Built](https://www.codenameone.com/blog/ai-built-uis-that-dont-look-ai-built/)
 - [Your Own Support Chat, in the App and on the Web](https://www.codenameone.com/blog/your-own-support-chat-in-app-and-on-the-web/)
 - [Vibe Code 3D Apps That Compile: A three.js API in Java](https://www.codenameone.com/blog/vibe-code-3d-apps-that-compile/)
 - [Hand Out a Link, Approve Your Beta Testers Later](https://www.codenameone.com/blog/hand-out-a-link-approve-beta-testers-later/)
@@ -40,7 +41,6 @@
 - [Turn Your Figma, Sketch or HTML Design Into Working Forms](https://www.codenameone.com/blog/turn-figma-sketch-and-html-into-forms/)
 - [Build a Side Scroller Your Server Can Replay Frame for Frame](https://www.codenameone.com/blog/build-a-side-scroller-your-server-can-verify/)
 - [Faster Reads the Build Won&#39;t Let You Break, and gRPC for Your Java Backend](https://www.codenameone.com/blog/read-only-transactions-grpc-and-more/)
-- [Server for $1 Per Month](https://www.codenameone.com/blog/server-for-1-dollar-per-month/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
