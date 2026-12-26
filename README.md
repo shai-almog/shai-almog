@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Find Out Who Wants Your App Before You Build It](https://www.codenameone.com/blog/find-out-who-wants-your-app/)
 - [We Looked at 116 Competitors and Here&#39;s Why We&#39;re Better](https://www.codenameone.com/blog/we-looked-at-116-competitors/)
 - [AI Built UIs That Don&#39;t Look AI Built](https://www.codenameone.com/blog/ai-built-uis-that-dont-look-ai-built/)
 - [Your Own Support Chat, in the App and on the Web](https://www.codenameone.com/blog/your-own-support-chat-in-app-and-on-the-web/)
@@ -40,7 +41,6 @@
 - [Launch Your Own Language Tutoring App With AI and Human Teachers](https://www.codenameone.com/blog/launch-a-language-tutoring-app/)
 - [Review the 30,000 Lines Your Agent Wrote Without Reading Them Top to Bottom](https://www.codenameone.com/blog/review-ai-generated-code-visually/)
 - [Turn Your Figma, Sketch or HTML Design Into Working Forms](https://www.codenameone.com/blog/turn-figma-sketch-and-html-into-forms/)
-- [Build a Side Scroller Your Server Can Replay Frame for Frame](https://www.codenameone.com/blog/build-a-side-scroller-your-server-can-verify/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
