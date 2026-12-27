@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Why Nobody Installs Your App, and What to Fix](https://www.codenameone.com/blog/why-nobody-installs-your-app/)
 - [Find Out Who Wants Your App Before You Build It](https://www.codenameone.com/blog/find-out-who-wants-your-app/)
 - [We Looked at 116 Competitors and Here&#39;s Why We&#39;re Better](https://www.codenameone.com/blog/we-looked-at-116-competitors/)
 - [AI Built UIs That Don&#39;t Look AI Built](https://www.codenameone.com/blog/ai-built-uis-that-dont-look-ai-built/)
@@ -40,7 +41,6 @@
 - [Twenty New Components You Won&#39;t Have to Write Yourself](https://www.codenameone.com/blog/twenty-new-components-for-your-app/)
 - [Launch Your Own Language Tutoring App With AI and Human Teachers](https://www.codenameone.com/blog/launch-a-language-tutoring-app/)
 - [Review the 30,000 Lines Your Agent Wrote Without Reading Them Top to Bottom](https://www.codenameone.com/blog/review-ai-generated-code-visually/)
-- [Turn Your Figma, Sketch or HTML Design Into Working Forms](https://www.codenameone.com/blog/turn-figma-sketch-and-html-into-forms/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
