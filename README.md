@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Python on Your iPhone, Kotlin on Your Server](https://www.codenameone.com/blog/python-on-your-iphone-kotlin-on-your-server/)
 - [See Every Screen Your Agent Broke](https://www.codenameone.com/blog/see-every-screen-your-agent-broke/)
 - [Build a Browser Extension That Runs in Safari Too](https://www.codenameone.com/blog/build-a-browser-extension/)
 - [Be the Only Choice in a Small Store](https://www.codenameone.com/blog/be-the-only-choice-in-a-small-store/)
@@ -40,7 +41,6 @@
 - [Google Play Will Rank Apps by Memory. Here&#39;s What Changed in Your Build.](https://www.codenameone.com/blog/google-play-memory-rules/)
 - [Your Settings Screen From One Annotated Class](https://www.codenameone.com/blog/settings-screen-from-one-class/)
 - [Mail, Chat, an AI Assistant and a Whole Social Network for Your App](https://www.codenameone.com/blog/mail-chat-and-ai-in-one-api/)
-- [I See Dead Apps](https://www.codenameone.com/blog/i-see-dead-apps/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
