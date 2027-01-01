@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [How I Learned to Stop Worrying and Love the Vibe Coders](https://www.codenameone.com/blog/how-i-learned-to-stop-worrying-and-love-the-vibe-coders/)
 - [Python on Your iPhone, Kotlin on Your Server](https://www.codenameone.com/blog/python-on-your-iphone-kotlin-on-your-server/)
 - [See Every Screen Your Agent Broke](https://www.codenameone.com/blog/see-every-screen-your-agent-broke/)
 - [Build a Browser Extension That Runs in Safari Too](https://www.codenameone.com/blog/build-a-browser-extension/)
@@ -40,7 +41,6 @@
 - [Take Card Payments and Run a Register From Java](https://www.codenameone.com/blog/card-terminals-and-pos-hardware/)
 - [Google Play Will Rank Apps by Memory. Here&#39;s What Changed in Your Build.](https://www.codenameone.com/blog/google-play-memory-rules/)
 - [Your Settings Screen From One Annotated Class](https://www.codenameone.com/blog/settings-screen-from-one-class/)
-- [Mail, Chat, an AI Assistant and a Whole Social Network for Your App](https://www.codenameone.com/blog/mail-chat-and-ai-in-one-api/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
