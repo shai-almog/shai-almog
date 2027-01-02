@@ -21,6 +21,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Find Out Why Apple Will Reject You, Before Apple Does](https://www.codenameone.com/blog/find-out-why-apple-will-reject-you/)
 - [How I Learned to Stop Worrying and Love the Vibe Coders](https://www.codenameone.com/blog/how-i-learned-to-stop-worrying-and-love-the-vibe-coders/)
 - [Python on Your iPhone, Kotlin on Your Server](https://www.codenameone.com/blog/python-on-your-iphone-kotlin-on-your-server/)
 - [See Every Screen Your Agent Broke](https://www.codenameone.com/blog/see-every-screen-your-agent-broke/)
@@ -40,7 +41,6 @@
 - [Photo and Video Editing Your Users Can Describe in Words](https://www.codenameone.com/blog/agentic-photo-and-video-editing/)
 - [Take Card Payments and Run a Register From Java](https://www.codenameone.com/blog/card-terminals-and-pos-hardware/)
 - [Google Play Will Rank Apps by Memory. Here&#39;s What Changed in Your Build.](https://www.codenameone.com/blog/google-play-memory-rules/)
-- [Your Settings Screen From One Annotated Class](https://www.codenameone.com/blog/settings-screen-from-one-class/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
